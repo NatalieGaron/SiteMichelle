@@ -1,0 +1,97 @@
+/* =========================
+   Styles généraux
+   ========================= */
+
+body {
+  background-image: url("../images/lac.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.page-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(240, 248, 255, 0.95);
+    color: #333333;
+}
+
+h1,
+.intro {
+    margin-left: 25px;
+}
+
+/* =========================
+   En-tête
+   ========================= */
+
+header {
+  padding-left: 20px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+header ul {
+  margin-left: 0;
+  padding-left: 20px;
+}
+
+/* =========================
+   Mise en page principale (en deux colonnes)
+   ========================= */
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 20px;
+}
+
+/* =========================
+   Colonne photo
+   ========================= */
+
+/* Colonne de gauche */
+.photo-col {
+  flex: 0 0 300px; /* largeur fixe */
+}
+
+/* Photo */
+.portrait {
+  width: 100%;
+  border-radius: 0px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   Colonne contenu (de droite)
+   ========================= */
+
+.content-col {
+  flex: 1;
+  background-color: rgba(240, 248, 255, 0.65); /* Couleur de fond avec transparence */
+  color: #333333;
+  padding: 20px;
+  border-radius: 0px;
+}
+
+/* =========================
+   Mobile
+   ========================= */
+
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .photo-col {
+    margin-bottom: 20px;
+  }
+}

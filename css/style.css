@@ -7,7 +7,6 @@
 }
 
 body {
-  background-image: url("../images/lac.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -16,6 +15,22 @@ body {
   font-family: Arial, sans-serif;
   color: white;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.page-index {
+  background-image: url("../images/lac.jpg");
+}
+
+.intervention {
+  background-image: url("../images/champs.jpg");
+}
+
+.problematique {
+  background-image: url("../images/lac2.jpg");
+}
+
+.honoraires {
+  background-image: url("../images/lac3.jpg");
 }
 
 .page-content {

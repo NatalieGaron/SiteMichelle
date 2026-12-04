@@ -1,7 +1,7 @@
-- Pour la section Intervention psychosociale, aérer les paragraphes
-- Mettre le texte de mon approche en sessous de à propos
+- Pour la section Intervention psychosociale, aérer les paragraphes (fait)
+- Mettre le texte de mon approche en sessous de à propos (fait)
 - Fond d'écran bureau avec chaise pour problématique
-- Mes services sont-ils remboursées par vos assurances, adapter le paragraphe avec le je
+- Mes services sont-ils remboursées par vos assurances, adapter le paragraphe avec le je (fait)
 - Pour section services et honoraires mettre une image qui montre que c'est un résultat (lumière au bout du tunnel)
 - Mettre des images de la Mauricie pour rendre ça plus Localisé
-- Clientèles desservie au lieu d'au singulier, en parler à Michelle
+- Clientèles desservies au lieu d'au singulier, en parler à Michelle

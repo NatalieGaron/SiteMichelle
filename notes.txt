@@ -1,5 +1,9 @@
-- Pour la section Intervention psychosociale, aérer les paragraphes (fait)
-- Mettre le texte de mon approche en sessous de à propos (fait)
-- Mes services sont-ils remboursées par vos assurances, adapter le paragraphe avec le je (fait)
-- Mettre des images de la Mauricie pour rendre ça plus Localisé (pas trouvé sur le net)
-- photo d'un bureau pour services et honoraires
+- (fait) Pour la section Intervention psychosociale, aérer les paragraphes.
+- (fait) Mettre le texte de mon approche en sessous de à propos.
+- (fait) Mes services sont-ils remboursées par vos assurances, adapter le paragraphe avec le "Je".
+- Mettre des images de la Mauricie pour rendre ça plus Localisé (pas trouvé sur le net).
+- (fait) photo d'un bureau pour services et honoraires.
+- IA m'a dit: Pour la page Honoraires, je te suggérerais d'éviter les images d'argent, de cartes de crédit ou de factures. Ça donne souvent une impression trop commerciale pour un service psychosocial.
+- Mis des +/- au lieu des flèches pour la page Problématiques traitées et clientèle desservie.
+- Le site par Muse est trop chargé et un peu agressant, et trop différent de l'idée originale. 
+- Voir ce que j'ai trouvé sur Copilot pour déployer le site

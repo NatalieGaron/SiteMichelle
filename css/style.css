@@ -22,7 +22,7 @@ body {
 }
 
 .intervention {
-  background-image: url("../images/champs.jpg");
+  background-image: url("../images/chaises.jpg");
 }
 
 .problematique {
@@ -30,7 +30,7 @@ body {
 }
 
 .honoraires {
-  background-image: url("../images/lac3.jpg");
+  background-image: url("../images/coffee.jpg");
 }
 
 .page-content {
@@ -120,3 +120,30 @@ header ul {
     margin-bottom: 20px;
   }
 }
+
+
+details summary {
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+    padding: 12px 0;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details summary::before {
+    content: "+";
+    display: inline-block;
+    width: 1.2em;
+    margin-right: 8px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+details[open] summary::before {
+    content: "−";
+}
+
+

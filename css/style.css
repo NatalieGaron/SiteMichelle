@@ -19,6 +19,10 @@ body {
     background-repeat: no-repeat;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* ==================================================
    2. IMAGES D'ARRIÈRE-PLAN PAR PAGE
    ================================================== */

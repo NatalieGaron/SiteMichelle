@@ -1,128 +1,28 @@
 /* ==================================================
-   1. RESET ET STYLES GLOBAUX
+   1. RESET ET PARAMÈTRES GLOBAUX
    ================================================== */
-
-
-.demarche {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 40px 20px;
-}
- 
-.etape {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    margin-bottom: 60px; /* espace entre les étapes */
-}
- 
-.numero {
-    width: 50px;
-    height: 50px;
-    min-width: 50px;
- 
-    border-radius: 50%;
-    background-color: #6E9887;
- 
-    color: white;
-    font-size: 1.5rem;
-    font-weight: bold;
- 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
- 
-.contenu h3 {
-    margin-top: 0;
-    font-size: 1.8rem;
-}
- 
-.contenu p {
-    font-size: 1.1rem;
-}
-.numero {
-    position: relative;
-}
-
-.numero::after {
-    content: "";
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    width: 2px;
-    height: 60px;
-    background: #6E9887;
-    transform: translateX(-50%);
-}
-
-.etape:last-child .numero::after {
-    display: none;
-}
-
-
-
-
-
-
-
-
-
-
-
 
 * {
     box-sizing: border-box;
-}
-
-.menu-principal {
-    border-top: 2px solid #466A73;
-    border-bottom: 2px solid #466A73;
-}
-
-.menu-principal ul {
-    display: flex;
-    justify-content: left;
-    gap: 30px;
-    list-style: none;
-    margin: 0;
-    padding: 15px;
-}
-
-.menu-principal li {
-    margin: 0;
-}
-
-.menu-principal a {
-    color: black;          /* texte noir */
-    font-size: 1.2rem;     /* plus gros */
-    font-weight: bold;     /* gras */
-    text-decoration: none;
-}
-
-.menu-principal a:hover {
-    color: #6E9887;
-}
-
-body {
-    margin: 0;
-    min-height: 100vh;
-
-    font-family: Arial, sans-serif;
-    color: white;
-    text-shadow: 2px 2px 4px rgba(0,0,0,.8);
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .8);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 /* ==================================================
-   2. IMAGES D'ARRIÈRE-PLAN PAR PAGE
+   2. IMAGES D'ARRIÈRE-PLAN
    ================================================== */
 
 .page-index {
@@ -142,23 +42,32 @@ html {
 }
 
 /* ==================================================
-   3. CONTENEURS PRINCIPAUX
+   3. MISE EN PAGE PRINCIPALE
    ================================================== */
 
-.page-content {
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 30px;
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 20px;
+}
 
-    background-color: rgba(240,248,255,.95);
-    color: #333;
+.photo-col {
+    flex: 0 0 300px;
 }
 
 .content-col {
     flex: 1;
     padding: 20px;
+    background-color: rgba(240, 248, 255, 0.65);
+    color: #333;
+}
 
-    background-color: rgba(240,248,255,.65);
+.page-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(240, 248, 255, 0.95);
     color: #333;
 }
 
@@ -167,15 +76,14 @@ html {
    ================================================== */
 
 h1 {
-    margin-left: 0;
+    font-family: Ebrima, sans-serif;
     font-size: 3rem;
+    margin-left: 0;
 }
 
-/* futurs h2, h3, p, a, etc. */
-
-/* ==================================================
-   5. HEADER
-   ================================================== */
+h2 {
+    margin-top: 0;
+}
 
 header {
     text-align: left;
@@ -189,7 +97,116 @@ header ul {
 }
 
 /* ==================================================
-   6. LISTES
+   5. MENU PRINCIPAL
+   ================================================== */
+
+.menu-principal {
+    border-top: 2px solid #466A73;
+    border-bottom: 2px solid #466A73;
+}
+
+.menu-principal ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+}
+
+.menu-principal li {
+    margin: 0;
+}
+
+.menu-principal a {
+    color: black;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-principal a:hover {
+    color: #6E9887;
+}
+
+/* ==================================================
+   6. PHOTO
+   ================================================== */
+
+.portrait {
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+}
+
+/* ==================================================
+   7. SECTION DÉMARCHE D'INTERVENTION
+   ================================================== */
+
+.demarche {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.etape {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px; /* rapproché du texte */
+    margin-bottom: 60px;
+}
+
+.numero {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    border-radius: 50%;
+    background-color: #6E9887;
+    color: white;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.numero::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+
+    width: 2px;
+    height: 200px;
+
+    background: #6E9887;
+
+    transform: translateX(-50%);
+}
+
+.etape:last-child .numero::after {
+    display: none;
+}
+
+.contenu h2 {
+    margin: 0 0 10px 0;
+}
+
+.contenu p {
+    margin: 5px 0;
+    font-size: 1.1rem;
+}
+
+.contenu ul {
+    margin-left: 10px;
+    padding-left: 10px;
+}
+
+/* ==================================================
+   8. LISTES
    ================================================== */
 
 .page-content ol > li {
@@ -197,31 +214,7 @@ header ul {
 }
 
 /* ==================================================
-   7. MISE EN PAGE
-   ================================================== */
-
-.layout {
-    display: flex;
-    align-items: flex-start;
-    gap: 40px;
-    padding: 20px;
-}
-
-/* ==================================================
-   8. PHOTO
-   ================================================== */
-
-.photo-col {
-    flex: 0 0 300px;
-}
-
-.portrait {
-    width: 100%;
-    box-shadow: 0 10px 25px rgba(0,0,0,.25);
-}
-
-/* ==================================================
-   9. ACCORDÉONS (DETAILS)
+   9. ACCORDÉONS
    ================================================== */
 
 details summary {
@@ -240,7 +233,6 @@ details summary::before {
     display: inline-block;
     width: 1.2em;
     margin-right: 8px;
-
     font-size: 1.2em;
     font-weight: bold;
 }
@@ -254,6 +246,7 @@ details[open] summary::before {
    ================================================== */
 
 @media (max-width: 800px) {
+
     .layout {
         flex-direction: column;
         text-align: center;
@@ -261,5 +254,9 @@ details[open] summary::before {
 
     .photo-col {
         margin-bottom: 20px;
+    }
+
+    .etape {
+        align-items: flex-start;
     }
 }

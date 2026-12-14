@@ -6,10 +6,9 @@
 - (ok) IA m'a dit: Pour la page Honoraires, je te suggérerais d'éviter les images d'argent, de cartes de crédit ou de factures. Ça donne souvent une impression trop commerciale pour un service psychosocial.
 - (ok) Mis des +/- au lieu des flèches pour la page Problématiques traitées et clientèle desservie.
 - (discuté) Selon moi, le site par Muse est trop chargé et un peu agressant, et trop différent de l'idée originale. 
-- Utiliser le lien que Michelle m'a envoyé pour déployer le site
-- Pouvoir tout parcourir en scrollant avec retour en bas de page
+- (ok) Pouvoir tout parcourir en scrollant avec retour en bas de page
 - (fait) Reprendre photo sur autre site pour photo de Michelle
-
+- Exemple avec muse pour inspiration: https://muse.ai/s/site-web-michelle-hamel-t-s-sxe6xlxpnxdxrbjxm/d8aLt60756CUJEZFtwWwZHWK_zbZxUHhJeEZmgs9TDs
 - Est-ce que tu veux un lien "Prendre rendez-vous" qui te dirige vers les contacts?
 - Tu m'avais demandé de disposer ces items de la façon courante, veux-tu les avoir comme sur le site de Muse? (essayer comme ils l'ont fait)
     - Travailleuse sociale en pratique privée
@@ -17,13 +16,12 @@
     - Présentiel, visioconférence et téléphone
 - Pour l'instant ça se comporte bizarrement quand on Refresh, je vais arranger ça
 - Mettre le fichier pdf visible tout de suite et lui trouver un titre, le mettre dans intervention psychosociale
-- Enlever "Je suis Michelle Hamel, travailleuse sociale et membre de l'OTSTCFQ." de première page
-- Remplacer empathie par bienveillance
+- (ok) Enlever "Je suis Michelle Hamel, travailleuse sociale et membre de l'OTSTCFQ." de première page
+- (ok) Remplacer empathie par bienveillance
 - Placer le fichier PDF en dessous du texte de intervention psychosociale
 - Et je met un autre titre pour les éléments en liste, mettre étapes de la démarche
 - Voir si je peux mettre les titres en bleu
-- Mettre une virgule après le nom
+- (ok) Mettre une virgule après le nom
+- Utiliser le lien que Michelle m'a envoyé pour déployer le site
 
 
-Exemple avec muse
-https://muse.ai/s/site-web-michelle-hamel-t-s-sxe6xlxpnxdxrbjxm/d8aLt60756CUJEZFtwWwZHWK_zbZxUHhJeEZmgs9TDs

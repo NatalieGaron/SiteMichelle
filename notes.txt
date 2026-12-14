@@ -1,27 +1,22 @@
 - (fait) Pour la section Intervention psychosociale, aérer les paragraphes.
 - (fait) Mettre le texte de mon approche en sessous de à propos.
 - (fait) Mes services sont-ils remboursées par vos assurances, adapter le paragraphe avec le "Je".
-- (pas trouvé sur le net) Mettre des images de la Mauricie pour rendre ça plus Localisé.
 - (fait) photo d'un bureau pour services et honoraires.
-- (ok) IA m'a dit: Pour la page Honoraires, je te suggérerais d'éviter les images d'argent, de cartes de crédit ou de factures. Ça donne souvent une impression trop commerciale pour un service psychosocial.
-- (ok) Mis des +/- au lieu des flèches pour la page Problématiques traitées et clientèle desservie.
-- (discuté) Selon moi, le site par Muse est trop chargé et un peu agressant, et trop différent de l'idée originale. 
-- (ok) Pouvoir tout parcourir en scrollant avec retour en bas de page
+- (fait) IA m'a dit: Pour la page Honoraires, je te suggérerais d'éviter les images d'argent, de cartes de crédit ou de factures. Ça donne souvent une impression trop commerciale pour un service psychosocial.
+- (fait) Mis des +/- au lieu des flèches pour la page Problématiques traitées et clientèle desservie.
+- (fait) Pouvoir tout parcourir en scrollant avec retour en bas de page
+- (fait) Enlever "Je suis Michelle Hamel, travailleuse sociale et membre de l'OTSTCFQ." de première page
 - (fait) Reprendre photo sur autre site pour photo de Michelle
-- Exemple avec muse pour inspiration: https://muse.ai/s/site-web-michelle-hamel-t-s-sxe6xlxpnxdxrbjxm/d8aLt60756CUJEZFtwWwZHWK_zbZxUHhJeEZmgs9TDs
+- (fait) Remplacer empathie par bienveillance
+- (fait) Mettre une virgule après le nom
 - Est-ce que tu veux un lien "Prendre rendez-vous" qui te dirige vers les contacts?
-- Tu m'avais demandé de disposer ces items de la façon courante, veux-tu les avoir comme sur le site de Muse? (essayer comme ils l'ont fait)
-    - Travailleuse sociale en pratique privée
-    - Basée en Mauricie et Centre-du-Québec
-    - Présentiel, visioconférence et téléphone
-- Pour l'instant ça se comporte bizarrement quand on Refresh, je vais arranger ça
-- Mettre le fichier pdf visible tout de suite et lui trouver un titre, le mettre dans intervention psychosociale
-- (ok) Enlever "Je suis Michelle Hamel, travailleuse sociale et membre de l'OTSTCFQ." de première page
-- (ok) Remplacer empathie par bienveillance
-- Placer le fichier PDF en dessous du texte de intervention psychosociale
-- Et je met un autre titre pour les éléments en liste, mettre étapes de la démarche
+- Mettre le fichier pdf visible tout de suite et lui trouver un titre, le mettre en dessous du texte de intervention psychosociale
+- Mettre un autre titre pour les éléments en liste, mettre étapes de la démarche
 - Voir si je peux mettre les titres en bleu
-- (ok) Mettre une virgule après le nom
 - Utiliser le lien que Michelle m'a envoyé pour déployer le site
+- (pas trouvé sur le net, demander à mon père) Mettre des images de la Mauricie pour rendre ça plus Localisé.
+- Pour l'instant ça se comporte bizarrement quand on Refresh, je vais arranger ça
+- Demander si je met un titre au dessus de Individuel, Couple, Famille
+* Exemple avec muse pour inspiration: https://muse.ai/s/site-web-michelle-hamel-t-s-sxe6xlxpnxdxrbjxm/d8aLt60756CUJEZFtwWwZHWK_zbZxUHhJeEZmgs9TDs
 
 

@@ -75,10 +75,24 @@ body {
    4. TYPOGRAPHIE
    ================================================== */
 
+.sous-titre {
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #7a7a7a;
+    /* margin-bottom: 15px; */
+    font-weight: 500;
+    margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
 h1 {
     font-family: Ebrima, sans-serif;
-    font-size: 3rem;
+    font-size: 4rem;
     margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 h2 {

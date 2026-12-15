@@ -79,8 +79,9 @@ body {
     font-size: 0.8rem;
     letter-spacing: 4px;
     text-transform: uppercase;
-    color: #7a7a7a;
+    /* color: #7a7a7a; */
     /* margin-bottom: 15px; */
+    color: #643737;
     font-weight: 500;
     margin-left: 0;
     margin-top: 0;
@@ -89,10 +90,11 @@ body {
 
 h1 {
     font-family: Ebrima, sans-serif;
-    font-size: 4rem;
+    font-size: 2rem;
     margin-left: 0;
     margin-top: 0;
     margin-bottom: 0;
+    color: #643737;
 }
 
 h2 {
@@ -180,7 +182,8 @@ header ul {
     position: relative;
 
     border-radius: 50%;
-    background-color: #6E9887;
+    /* background-color: #6E9887; */
+    background-color: #643737;
     color: white;
 
     font-size: 1.2rem;
